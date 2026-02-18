@@ -1,0 +1,35 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#container {
+    background-color: #003049;
+    width: 90%;
+    height: 500px;
+    margin: 0 auto;
+    border: 5px solid #c22796;
+
+    display: flex;
+    flex-direction:row;
+}
+
+#container div{
+    text-align: center;
+    width: 80px;
+    height: 100px;
+}
+
+.first-div{
+    /* flex-shrink:3; */
+    flex-grow: 2;
+}
+
+.second-div{
+    /* flex-shrink:5; */
+    flex-grow: 4;
+}
